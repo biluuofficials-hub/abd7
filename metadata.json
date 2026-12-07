@@ -1,0 +1,6 @@
+{
+  "name": "Seller Toolkit",
+  "description": "COD Profit Calculator and Invoice Maker for Pakistani online sellers with Roman Urdu labels, PDF export, and WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
